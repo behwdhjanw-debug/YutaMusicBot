@@ -3,7 +3,7 @@ FROM nikolaik/python-nodejs:python3.9-nodejs18
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
-    PIP_NO_CACHE_DIR=1
+    PORT=10000
 
 WORKDIR /app
 
@@ -17,5 +17,7 @@ RUN python -m pip install --upgrade pip setuptools wheel \
     && python -m pip install -r requirements.txt
 
 COPY . .
+
+EXPOSE 10000
 
 CMD ["bash", "start"]
