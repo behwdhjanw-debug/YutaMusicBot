@@ -5,7 +5,6 @@ gitpython
 hachoir
 heroku3
 lyricsgenius
-motor==3.0.0
 pillow==9.5.0
 psutil
 py-tgcalls==0.8.6
@@ -20,3 +19,5 @@ TgCrypto
 youtube-search
 youtube-search-python
 yt-dlp==2025.9.26
+motor==3.0.0
+pymongo==4.3.3
